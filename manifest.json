@@ -1,0 +1,22 @@
+{
+  "name": "ছুটির ক্যালেন্ডার",
+  "short_name": "ছুটি",
+  "start_url": "https://HolidayCalendar71.blogspot.com",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0F766E",
+  "theme_color": "#0F766E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://github.com/bloger4213-oss/---/blob/739cd0ce6fca0976bf82823f5946d047e7ad6f0c/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://github.com/bloger4213-oss/---/blob/739cd0ce6fca0976bf82823f5946d047e7ad6f0c/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
